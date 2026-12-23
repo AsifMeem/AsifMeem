@@ -1,46 +1,7 @@
-# <img src="https://github.com/AsifMeem/AsifMeem/blob/main/wave.gif" width="30"/> Greetings 
+<p><a href="https://asifmeem.com/work/sortedout"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sortedout-dark.png"><img src="assets/sortedout-light.png" alt="A tombstone for SortedOut, 2019 to 2026, stamped Retired. A phone with a sad kangaroo on its screen leans against it." width="240"></picture></a></p>
 
-I am a Melbourne-based Software Engineer and I enjoy sharing my knowledge on statistics,
-software engineering and cloud computing @[codewithnumbers.com](https://codewithnumbers.com). When I’m not coding, you'll likely catch me on a hiking trail 🥾⛰️
+<p>Securing permanent residency was a mess, so I built the app I’d wanted. Then the government switched off the data it ran on.</p>
 
-# <img src="https://c.tenor.com/Pnb_hVWq2sgAAAAi/on-process-dig.gif" width="30"/> Tools under my belt
+<p><a href="https://asifmeem.com/work/sortedout"><b>Read the story</b></a></p>
 
-<strong>Languages:</strong> <img src="https://img.shields.io/badge/Code-typescript%20-blue?logo=typescript">  <img src="https://img.shields.io/badge/Code-C%23-blue?logo=csharp"> <img src="https://img.shields.io/badge/Code-python-green?logo=python"> 
-
-<strong>Front end:</strong> <img src="https://img.shields.io/badge/Code-react-blue?logo=react">
-
-<strong>Back end:</strong> <img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8FCloud-aws services-orange"> <img src="https://img.shields.io/badge/Code-.NET-orange?logo=.NET"> <img src="https://img.shields.io/badge/Code-python-green?logo=python">
-
-<strong>Infrastructure & DevOps:</strong> <img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8FCloud-aws cdk-green"> <img src="https://img.shields.io/badge/Tools-docker-green?logo=docker"> <img src="https://img.shields.io/badge/Tools-GithubActions-green?logo=Github Actions" > 
-
-# <img src="https://github.com/AsifMeem/AsifMeem/blob/main/typing.gif" width="50" /> Public Github Stats
-
-<a href="https://github.com/AsifMeem/AsifMeem">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=AsifMeem&count_private=true&show_icons=true&theme=dracula&line_height=27" alt="Asif's GitHub Stats" />
-</a>
-<a href="https://github.com/AsifMeem/AsifMeem">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AsifMeem&theme=dracula&langs_count=3" />
-</a>
-
-# Socials  
-<p align='center'>
- <img src="https://github.com/AsifMeem/AsifMeem/blob/main/follow.gif" width="40" /></a>&nbsp;&nbsp;
-<a href="https://medium.com/@asif.foysalm"><img height="30" src="https://github.com/AsifMeem/AsifMeem/blob/main/medium.png"></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/asif-foysal-meem/"><img height="30" src="https://github.com/AsifMeem/AsifMeem/blob/main/linkedinlogo.png"></a>
-</p>
-
-
-<!--
-**AsifMeem/AsifMeem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p><a href="https://asifmeem.com/work">Places I’ve worked</a> &nbsp;·&nbsp; <a href="https://asifmeem.com/work-with-me">Get in touch</a></p>
